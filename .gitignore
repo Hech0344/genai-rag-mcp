@@ -1,0 +1,19 @@
+# 機密：學校帳號密碼
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# 執行時產生的資料
+downloads/
+vector_store/
+hf_cache/
+logs/
+state/
+.lms_state.json
+*.log
+
+# 簡報與示範影片不放進 repo
+demo/
+slides/

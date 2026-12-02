@@ -1,0 +1,7 @@
+fastmcp
+python-dotenv
+playwright
+requests
+numpy
+pypdf
+python-pptx
