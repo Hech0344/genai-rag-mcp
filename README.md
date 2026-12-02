@@ -48,7 +48,7 @@ LM Studio 需要：
 cp .env.example .env   # Windows：copy .env.example .env
 ```
 
-在 `.env` 填入自己的 iLearning 帳號密碼。**`.env` 已列在 `.gitignore`，不會被上傳。**
+在 `.env` 填入自己的 iLearning 帳號密碼。
 
 ## 在 LM Studio 中掛上 MCP Server
 
